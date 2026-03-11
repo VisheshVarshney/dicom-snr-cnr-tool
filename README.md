@@ -73,7 +73,7 @@ This typically creates:
 ## Privacy / data policy
 
 - Do **not** commit any DICOMs, exports, screenshots, or logs.
-- This project’s `.gitignore` is configured to only allow the minimal open-source artifacts.
+- Please send bug reports/suggestions to varshneyvisheshin@gmail.com
 
 ## License
 
