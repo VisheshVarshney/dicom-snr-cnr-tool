@@ -1,6 +1,6 @@
-# DICOM SNR/CNR Analysis Tool (Spine MRI)
+# DICOM SNR/CNR Analysis Tool
 
-GUI tool to review DICOM images, draw ROIs for **L4–L5 disc** (signal) and **CSF at L4 level** (reference), and export **SNR/CNR** results to Excel.
+GUI tool to review DICOM images, draw ROIs for singla and noise, and export **SNR/CNR** results to Excel.
 
 ## What this repo contains
 
@@ -31,8 +31,8 @@ Then:
 - Click **Select Root Directory**
 - Choose the folder that contains your study export
 - Navigate images and draw ROIs:
-  - **Disc ROI(s)** (red): you may draw multiple
-  - **CSF ROI** (blue): one ROI, sized to match the most recent disc ROI
+  - **Signal ROI(s)** (red): you may draw multiple
+  - **Noise ROI** (blue): one ROI, sized to match the most recent signal ROI
 - Use **Export to Excel** to save results
 
 ## Expected input folder structure
@@ -54,7 +54,7 @@ The tool scans **all** scan folders and includes anything that can be read as DI
 ## Output
 
 - Exports an `.xlsx` file via a save dialog (you choose the location).
-- The export includes per-disc ROI metrics (SNR disc, SNR CSF, CNR disc-vs-CSF).
+- The export includes ROI metrics (SNR and CNR).
 
 ## Building a Windows `.exe` (optional)
 
@@ -62,13 +62,13 @@ If you want a single-file Windows GUI executable:
 
 ```bash
 pip install pyinstaller
-pyinstaller --noconsole --onefile --name DICOM_SNR_CNR_TOOL_SUBHARTI script.py
+pyinstaller --noconsole --onefile --name DICOM_SNR_CNR_TOOL script.py
 ```
 
 This typically creates:
 
-- `dist/DICOM_SNR_CNR_TOOL_SUBHARTI.exe`
-- `build/DICOM_SNR_CNR_TOOL_SUBHARTI/`
+- `dist/DICOM_SNR_CNR_TOOL.exe`
+- `build/DICOM_SNR_CNR_TOOL/`
 
 ## Privacy / data policy
 
